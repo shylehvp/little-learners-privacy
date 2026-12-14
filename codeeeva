@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy - Little Learners</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 850px;
+      margin: 40px auto;
+      padding: 20px;
+      line-height: 1.7;
+      color: #333;
+      background: #fff;
+    }
+    h1, h2 { color: #7359bd; }
+    h1 { text-align: center; }
+    footer {
+      margin-top: 40px;
+      border-top: 1px solid #ddd;
+      padding-top: 15px;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p><strong>Little Learners</strong></p>
+<p>Effective date: December 14, 2026</p>
+
+<h2>1. Introduction</h2>
+<p>Little Learners is an educational application designed
+to help young children learn alphabets, numbers, colours,
+shapes and animals through interactive activities.</p>
+<p>We respect children's privacy and aim to provide a
+safe and simple learning experience.</p>
+
+<h2>2. Information Collection</h2>
+<p>Based on the current application implementation,
+Little Learners does not directly collect personal
+information such as children's names, email addresses,
+phone numbers or home addresses.</p>
+<p>The reviewed app code does not implement an
+app-level system for transmitting personal information
+to an external server.</p>
+
+<h2>3. Learning Progress and Local Storage</h2>
+<p>Learning-related information, including progress,
+stars, achievements and completed activities, is stored
+locally on the device to maintain learning progress.</p>
+<p>The reviewed app code does not show a cloud-based
+learning-progress database.</p>
+
+<h2>4. Text-to-Speech</h2>
+<p>Little Learners uses the device's text-to-speech
+functionality for spoken instructions and feedback.
+Speech generation may depend on the operating system
+and installed speech engine. Their data practices are
+governed by their respective providers.</p>
+
+<h2>5. Third-Party Services</h2>
+<p>The reviewed application code does not show an
+app-level analytics, advertising or personal-data
+transmission service. Operating-system services and
+device components may operate under their own
+privacy policies.</p>
+
+<h2>6. Data Security and Retention</h2>
+<p>Learning progress is stored locally on the device.
+Android backup behaviour has not been independently
+verified. Locally stored progress may be lost if
+application data is cleared or the app is uninstalled.</p>
+
+<h2>7. Children's Privacy</h2>
+<p>Little Learners is designed for young children.
+The reviewed app implementation does not directly
+request children's personal information. Parents and
+guardians are encouraged to supervise children's use
+of the application.</p>
+
+<h2>8. Changes to This Policy</h2>
+<p>This policy may be updated when application features
+or data practices change. Updates will be published
+on this page with a revised effective date.</p>
+
+<h2>9. Contact Us</h2>
+<p>For privacy-related questions, contact:</p>
+<p><strong>Developer:</strong> CodeEeva</p>
+<p><strong>Email:</strong> codeeeva@gmail.com</p>
+
+<footer>
+  Privacy Policy for the Little Learners application.
+</footer>
+
+</body>
+</html>
